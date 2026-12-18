@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this software in your research, please cite it using the metadata below."
+type: software
+title: "QPSO-GWO Swarm Optimizer, 8-Agent Causal DAG, Wearable Bench Rig & 130 nm ASIC GDSII"
+version: 1.0.0
+license: MIT
+authors:
+  - family-names: Nishu
+    given-names: Arpan
+    affiliation: "Department of Biosciences and Bioengineering, Indian Institute of Technology Guwahati, Guwahati 781039, Assam, India"
+    email: n.arpan@iitg.ac.in
+abstract: "Hybrid Quantum-Behaved Particle Swarm / Grey Wolf Optimization (QPSO-GWO), 8-agent causal firewall directed acyclic graph (DAG), watertight parametric wrist-orthosis STL, ESP32-C3 sensor-fusion firmware, and 130 nm biomedical ASIC GDSII layout."
+keywords:
+  - swarm-optimization
+  - qpso
+  - esp32
+  - tinyml
+  - wearable-sensors
+  - asic
+  - gdsii
+  - cad

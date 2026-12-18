@@ -1,0 +1,23 @@
+{
+  "title": "QPSO-GWO Swarm Optimizer, 8-Agent Causal DAG, Wearable Bench Rig & 130 nm ASIC GDSII",
+  "upload_type": "software",
+  "description": "Hybrid Quantum-Behaved Particle Swarm / Grey Wolf Optimization (QPSO-GWO), 8-agent causal firewall directed acyclic graph (DAG), watertight parametric wrist-orthosis STL, ESP32-C3 sensor-fusion firmware, and 130 nm biomedical ASIC GDSII layout.",
+  "creators": [
+    {
+      "name": "Nishu, Arpan",
+      "affiliation": "Department of Biosciences and Bioengineering, Indian Institute of Technology Guwahati, Guwahati 781039, Assam, India"
+    }
+  ],
+  "keywords": [
+    "swarm-optimization",
+    "qpso",
+    "esp32",
+    "tinyml",
+    "wearable-sensors",
+    "asic",
+    "gdsii",
+    "cad"
+  ],
+  "license": "MIT",
+  "access_right": "open"
+}
