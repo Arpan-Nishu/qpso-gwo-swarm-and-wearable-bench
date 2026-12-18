@@ -1,7 +1,7 @@
 # QPSO-GWO Swarm, 8-Agent Causal DAG, Wearable Bench & 130 nm ASIC
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-1B365D.svg)](LICENSE)
-[![CI](https://github.com/arpannishu/qpso-gwo-swarm-and-wearable-bench/actions/workflows/ci.yml/badge.svg)](https://github.com/arpannishu/qpso-gwo-swarm-and-wearable-bench/actions/workflows/ci.yml)
+[![CI](https://github.com/Arpan-Nishu/qpso-gwo-swarm-and-wearable-bench/actions/workflows/ci.yml/badge.svg)](https://github.com/Arpan-Nishu/qpso-gwo-swarm-and-wearable-bench/actions/workflows/ci.yml)
 [![Zenodo DOI](https://img.shields.io/badge/Zenodo%20DOI-pending%20v1.0.0-475569.svg)](.zenodo.json)
 
 Multi-objective hardware/botanical optimization, inference-time causal graph auditing, fabrication-ready wearable orthosis computer-aided design (CAD), `ESP32-C3` firmware, and a `130 nm` biomedical Application-Specific Integrated Circuit (ASIC) layout.
